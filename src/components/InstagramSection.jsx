@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Instagram, Heart, MessageCircle, Play, Film } from 'lucide-react';
+import { Instagram, Heart, MessageCircle, Play, Film, X } from 'lucide-react';
 
 const REAL_MEDIA_ITEMS = [
   {
@@ -121,6 +121,35 @@ export default function InstagramSection() {
         </div>
 
       </div>
+
+      {/* Video Player Modal */}
+      {activeVideo && (
+        <div
+          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 animate-fade-in"
+          onClick={() => setActiveVideo(null)}
+        >
+          <div
+            className="relative w-full max-w-md bg-black rounded-3xl overflow-hidden shadow-2xl border border-white/15"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setActiveVideo(null)}
+              aria-label="Fechar vídeo"
+              className="absolute top-3 right-3 z-10 p-2 rounded-full bg-black/60 hover:bg-[#C85A32] text-white transition-colors"
+            >
+              <X className="w-5 h-5" />
+            </button>
+            <video
+              key={activeVideo}
+              src={activeVideo}
+              controls
+              autoPlay
+              playsInline
+              className="w-full max-h-[80vh] object-contain bg-black"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

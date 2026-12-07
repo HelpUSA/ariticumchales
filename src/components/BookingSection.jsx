@@ -24,12 +24,14 @@ export default function BookingSection() {
 
   // Chalé price multiplier relative to basePricePerNight
   const chaleMultipliers = {
+    mezanino: 1.52,
     duplo: 1.0,
     triplo: 1.28,
     quadruple: 1.56
   };
 
   const chaleNames = {
+    mezanino: 'Chalé Mezanino (Destaque)',
     duplo: 'Chalé Duplo (Casal)',
     triplo: 'Chalé Triplo',
     quadruple: 'Chalé Quádruplo'
@@ -163,6 +165,7 @@ export default function BookingSection() {
                     onChange={(e) => setChaleType(e.target.value)}
                     className="w-full bg-[#0E4733] border border-white/20 rounded-2xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#C85A32]"
                   >
+                    <option value="mezanino">Chalé Mezanino (Destaque - 4p)</option>
                     <option value="duplo">Chalé Duplo (Casal - 2p)</option>
                     <option value="triplo">Chalé Triplo (3p)</option>
                     <option value="quadruple">Chalé Quádruplo (4p)</option>

@@ -31,6 +31,7 @@ export const en = {
     title: 'Our Accommodations',
     subtitle: 'High-standard chalets crafted for comfort, privacy, and cooking autonomy.',
     all: 'All',
+    mezanino: 'Mezzanine Chalet (Featured)',
     double: 'Double Chalet (Couples)',
     triple: 'Triple Chalet',
     quadruple: 'Quadruple Chalet',

@@ -56,11 +56,11 @@ const CHALES_DATA = [
     subtitle: 'Perfeito para pequenas famílias ou trios de amigos',
     capacity: 'Até 3 Pessoas',
     priceEstimate: 'R$ 320 / noite',
-    image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80',
+    image: '/midia/snapgram.io_175079632579.jpg',
     video: '/midia/snapgram.io_211405166547.mp4',
     gallery: [
-      'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80',
-      '/midia/snapgram.io_175079632579.jpg'
+      '/midia/snapgram.io_175079632579.jpg',
+      '/midia/snapgram.io_169006600724.jpg'
     ],
     description: 'Espaço funcional e extremamente acolhedor. Equipado com cama de casal e solteiro, cozinha gourmet privativa pronta para refeições práticas, TV 50", ar-condicionado split e ambiente super ventilado.',
     features: [
@@ -79,11 +79,11 @@ const CHALES_DATA = [
     subtitle: 'Espaçoso e completo para famílias e grupos',
     capacity: 'Até 4 Pessoas',
     priceEstimate: 'R$ 390 / noite',
-    image: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1000&q=80',
+    image: '/midia/snapgram.io_169006600724.jpg',
     video: '/midia/snapgram.io_211405214645.mp4',
     gallery: [
-      'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80',
-      '/midia/snapgram.io_169006600724.jpg'
+      '/midia/snapgram.io_169006600724.jpg',
+      '/midia/snapgram.io_175079632579.jpg'
     ],
     description: 'Nosso chalé de maior capacidade para grupos de até 4 pessoas. Possui espaço amplo, cozinha gourmet privativa totalmente equipada, mesa de refeições, TV 50", ar-condicionado split e varanda espaçosa.',
     features: [

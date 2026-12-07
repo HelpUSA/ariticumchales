@@ -31,6 +31,7 @@ export const es = {
     title: 'Nuestras Acomodaciones',
     subtitle: 'Cabañas de alto nivel diseñadas para la máxima comodidad, privacidad y autonomía gastronómica.',
     all: 'Todas',
+    mezanino: 'Cabaña Mezanine (Destacada)',
     double: 'Cabaña Doble (Parejas)',
     triple: 'Cabaña Triple',
     quadruple: 'Cabaña Cuádruple',
